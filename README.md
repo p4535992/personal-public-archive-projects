@@ -1,6 +1,4 @@
-# Public projects — p4535992 (last 2 years)
-
-Fonte: <https://github.com/p4535992?tab=repositories> — dati rilevati il 2026-12-16.
+# Public projects
 
 | Nome | Descrizione | Fork | URL |
 | --- | --- | --- | --- |
