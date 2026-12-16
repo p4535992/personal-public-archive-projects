@@ -2,7 +2,6 @@
 
 | Nome | Descrizione | Fork | URL |
 | --- | --- | --- | --- |
-| personal-public-archive-projects | Personal public archive repository: contains the Markdown list of public projects from the last two years | No | <https://github.com/p4535992/personal-public-archive-projects> |
 | tabby-sidebar-scp | Standalone Tabby plugin: SCP file browser in the side panel, tied to the active SSH session | No | <https://github.com/p4535992/tabby-sidebar-scp> |
 | homebrew-img | Homebrew images for 5etools | Yes | <https://github.com/p4535992/homebrew-img> |
 | homebrew | Homebrew JSONs compatible with 5etools | Yes | <https://github.com/p4535992/homebrew> |
